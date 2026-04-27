@@ -1,0 +1,338 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f1f5f9;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.description {
+  max-width: 750px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn.primary {
+  background: #0f172a;
+  color: white;
+}
+
+.btn.secondary {
+  background: white;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.metric-card,
+.chart-card,
+.setup-card,
+.note {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+}
+
+.metric-card {
+  padding: 18px;
+}
+
+.metric-card.good {
+  background: #ecfdf5;
+}
+
+.metric-card.warn {
+  background: #fffbeb;
+}
+
+.metric-card.bad {
+  background: #fef2f2;
+}
+
+.metric-title {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.metric-value {
+  margin: 8px 0 0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.metric-sub {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.chart-card {
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chart-header h3 {
+  margin: 0;
+}
+
+.chart-header span {
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 4px 10px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.chart-scroll {
+  overflow-x: auto;
+}
+
+.chart-svg {
+  min-width: 720px;
+}
+
+.axis {
+  stroke: #cbd5e1;
+}
+
+.chart-line {
+  stroke: #0f172a;
+  stroke-width: 3;
+}
+
+.chart-dot {
+  fill: #0f172a;
+}
+
+.chart-label {
+  fill: #64748b;
+  font-size: 10px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: white;
+  border-radius: 16px;
+  padding: 6px;
+  gap: 6px;
+  margin-bottom: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+.tabs button {
+  border: none;
+  background: transparent;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #475569;
+}
+
+.tabs button.active {
+  background: #0f172a;
+  color: white;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.note {
+  padding: 14px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow: auto;
+  background: white;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  background: #f8fafc;
+  color: #475569;
+  text-align: right;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: right;
+}
+
+.sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: white;
+  text-align: left;
+}
+
+thead .sticky-col {
+  background: #f8fafc;
+}
+
+.week-cell {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.money-input {
+  width: 120px;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  text-align: right;
+}
+
+.amount {
+  white-space: nowrap;
+}
+
+.strong {
+  font-weight: 800;
+}
+
+.positive {
+  color: #047857;
+  font-weight: 700;
+}
+
+.negative {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.warning-text {
+  color: #b45309;
+}
+
+.setup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.setup-card {
+  padding: 16px;
+}
+
+.setup-card label {
+  display: block;
+  margin-bottom: 8px;
+  color: #475569;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.setup-card .money-input {
+  width: 100%;
+}
+
+@media (max-width: 1000px) {
+  .metrics-grid,
+  .setup-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 650px) {
+  .app-page {
+    padding: 12px;
+  }
+
+  .metrics-grid,
+  .setup-grid,
+  .tabs {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
